@@ -1,0 +1,6 @@
+{
+  "name": "وثاق | Wethaq — ضمان الخدمة الذكي للاتصالات",
+  "description": "منصة وثاق لضمان جودة خدمة الاتصالات بالذكاء الاصطناعي والتعويض التلقائي الفوري في المملكة العربية السعودية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

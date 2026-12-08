@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --wethaq-navy: #0B2A4A;
+    --wethaq-teal: #0A9CA5;
+  }
+
+  html {
+    font-family: 'Tajawal', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+  }
+
+  .font-arabic-alt {
+    font-family: 'IBM Plex Sans Arabic', 'Tajawal', sans-serif;
+  }
+
+  .font-tabular {
+    font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes voiceWave {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-voice-bar {
+  animation: voiceWave 1s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes cardShimmer {
+  0% {
+    transform: translateX(140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(-160%) skewX(-20deg);
+  }
+}
+
+.animate-card-shimmer {
+  animation: cardShimmer 4.5s ease-in-out infinite;
+}
+
